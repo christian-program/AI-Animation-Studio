@@ -1,0 +1,6 @@
+{
+  "name": "AI Animation Studio",
+  "description": "An AI-powered animation studio to transform static images into animated cinematic videos from creative instructions with prompt engineering and export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
